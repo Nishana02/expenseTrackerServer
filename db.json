@@ -1,0 +1,25 @@
+{
+  "expense": [
+    {
+      "name": "Bus Ticket",
+      "amount": "80",
+      "category": "Travel",
+      "date": "2025-11-01",
+      "id": "8622"
+    },
+    {
+      "id": "2816",
+      "name": "Groceries",
+      "amount": "1000",
+      "category": "Shopping",
+      "date": "2025-11-12"
+    },
+    {
+      "id": "aa69",
+      "name": "Clothes",
+      "amount": "5000",
+      "category": "Shopping",
+      "date": "2025-11-21"
+    }
+  ]
+}
